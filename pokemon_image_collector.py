@@ -1,4 +1,4 @@
-pip install requests beautifulsoup4
+# Install dependencies with: pip install -r requirements.txt
 
 import os
 import re
